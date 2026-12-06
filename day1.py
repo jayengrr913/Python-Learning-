@@ -8,3 +8,6 @@ if not name == "Jay":
     print("True")
 else:
     print("False")
+
+for i in range(1, 10):
+    print(i)
